@@ -82,6 +82,14 @@ me = Developer()
 
 ---
 
+## 🏝️ AI/ML Island — Interactive Portfolio
+
+Explore [Shivam Verma's AI/ML Island (Shivam Island)](https://shivam-island.pages.dev/), my interactive 3D portfolio featuring machine learning projects, research experiments, Mochi and the Underground AI Arena.
+
+[Explore AI/ML Island](https://shivam-island.pages.dev/) · [Quick Portfolio](https://shivam-island.pages.dev/quick) · [Source Code](https://github.com/csshivamverma54/Island)
+
+---
+
 ## 🚀 Featured Projects
 
 <div align="center">
